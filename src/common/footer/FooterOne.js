@@ -128,7 +128,7 @@ export default class FooterOne extends React.Component {
                         <div class="container">
                             <div class="bottom-inner">
                                 <div class="copyright">
-                                    <p>Copyright © 2023 All Rights Reserved By <a href="https://www.globaldigitalcare.pk/" target="_blank" rel="noopener noreferrer">Global Digital Care</a>.</p>
+                                    <p>Copyright © 2026 All Rights Reserved By <a href="https://www.globaldigitalcare.pk/" target="_blank" rel="noopener noreferrer">Global Digital Care</a>.</p>
                                 </div>
 
                                 <ul class="footer-one__bottom-menu">
